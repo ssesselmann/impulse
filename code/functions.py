@@ -663,7 +663,7 @@ def publish_spectrum(filename):
     logger.info(f'functions.publish_spectrum {filename}\n')
     url = "https://gammaspectacular.com/spectra/publish_spectrum"
     api_key = get_api_key()
-    logger.info(f'Api key obtained {api_key}\n')
+    logger.info('Api key obtained')
     spectrum_file_path = f'{data_directory}/{filename}.json'
     try:
         with open(spectrum_file_path, 'rb') as file:

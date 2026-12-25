@@ -65,7 +65,7 @@ if __name__ == '__main__':
     if not getattr(sys, 'frozen', False) or (len(sys.argv) == 1):
         Timer(1, lambda: open_browser(port)).start()
 
-    app.run(host='0.0.0.0', debug=False, threaded=True, port=port)
+    app.run(host='0.0.0.1', debug=False, threaded=True, port=port)
 
 
 
